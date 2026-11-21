@@ -135,21 +135,34 @@ the chart endpoint instead of drawing an empty row.
 Open to internships, to collaboration, and to being told I am doing something in
 a stupid way.
 
-<h2 align="left">Activity</h2>
+<h2 align="left">Open source</h2>
 
-<details>
-<summary>Contribution history</summary>
+I fix small bugs in libraries I use. Each change is a test that fails first, a
+fix that makes it pass, and nothing else, so a maintainer can review it in a few
+minutes. Sixty of these have landed upstream. They cluster around parsers,
+numeric edge cases and rendering:
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-  <img src="assets/activity-light.svg" width="680" alt="Contribution activity across the last 53 weeks">
-</picture>
+- [gonum/gonum#2139](https://github.com/gonum/gonum/pull/2139) — `StdDev` of
+  constant data returned `NaN`; the two-pass variance went a few bits negative,
+  so clamp it to zero.
+- [getkin/kin-openapi#1440](https://github.com/getkin/kin-openapi/pull/1440) — a
+  YAML `$ref` whose value was not a string was accepted and failed later;
+  reject it at parse time.
+- [dop251/goja#865](https://github.com/dop251/goja/pull/865) —
+  `setUTCMilliseconds` computed from the wrong second before the epoch.
+- [charmbracelet/bubbles#1087](https://github.com/charmbracelet/bubbles/pull/1087)
+  — the text-input cursor was one cell off for wide characters and scrolled
+  values.
+- [hjson/hjson-go#98](https://github.com/hjson/hjson-go/pull/98) — a string
+  spelling a number outside the float64 range was written unquoted and could
+  not be read back.
+- [DiffCI/core#334](https://github.com/DiffCI/core/pull/334) — a bare
+  `testdata` token in one package disqualified another package's selective test
+  route.
 
-Regenerated daily by <code>.github/workflows/activity.yml</code> and committed
-into this repository, so it renders with no third-party service in the path.
-
-</details>
+The pattern is the point: a narrow failure, a regression test, and a fix a
+maintainer can read in one sitting. I would rather be known for six of these
+than for sixty.
 
 ---
 
