@@ -172,8 +172,9 @@ than for sixty.
   <img src="https://komarev.com/ghpvc/?username=shounakjoshi88-a11y&label=Profile%20views&color=blue&style=flat" alt="Profile view count" />
 </p>
 
-<sub>Drawn as static SVG in <code>assets/</code> by me, not fetched from a badge
-service, so nothing on this page can break or quietly rot. The fox is a
+<sub>The icons, fox and profile-view counter are static files in
+<code>assets/</code>, drawn by me, so nothing local can quietly rot. The one
+exception is the Flisk badge above, which is a live shields.io image. The fox is a
 hand-drawn pixel sprite animated as a GIF, because GitHub strips inline SVG from
 Markdown. Both themes are designed rather than inverted, and contrast clears
 WCAG AA throughout.</sub>
