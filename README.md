@@ -137,9 +137,11 @@ a stupid way.
 
 <h2 align="left">Open source</h2>
 
+[![FLISK HALL OF FAME @shounakjoshi88-a11y • 1 merged PR](https://img.shields.io/badge/FLISK%20HALL%20OF%20FAME-%40shounakjoshi88_a11y%20%E2%80%A2%201%20merged%20PR-06b6d4?style=for-the-badge&labelColor=07080f)](https://github.com/flisk-sh/flisk/issues?q=is%3Aissue+is%3Aopen+label%3Acommunity)
+
 I fix small bugs in libraries I use. Each change is a test that fails first, a
 fix that makes it pass, and nothing else, so a maintainer can review it in a few
-minutes. Sixty of these have landed upstream. They cluster around parsers,
+minutes. Seventy-one of these have landed upstream. They cluster around parsers,
 numeric edge cases and rendering:
 
 - [gonum/gonum#2139](https://github.com/gonum/gonum/pull/2139) — `StdDev` of
