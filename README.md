@@ -16,71 +16,65 @@
 
 <table>
   <tr>
-    <td width="62%">
-      <p><b>💡 About me:</b> BTech CSE at Ramdeobaba University, Nagpur, second year. Coordinator at <b>Engineering India RBU</b>, eight Nagpur colleges. I build agentic systems that plan, execute, verify and retry, real-time apps where the race conditions are the real problem, and graphics engines from scratch.</p>
+    <td width="60%" valign="top">
+      <p><b>About me</b></p>
+      <p>BTech CSE at Ramdeobaba University, Nagpur, second year. Coordinator at <b>Engineering India RBU</b>, eight Nagpur colleges.</p>
       <p><sub>The projects are small. The problems inside them are not.</sub></p>
     </td>
-    <td width="38%" align="center">
-      <img src="assets/fox.gif" width="230" alt="An animated pixel-art fox sitting and blinking, with an ear twitch and a tail swaying between three positions." />
+    <td width="40%" align="center" valign="middle">
+      <img src="assets/fox.gif" width="220" alt="An animated pixel-art fox sitting and blinking, with an ear twitch and a tail swaying between three positions." />
     </td>
   </tr>
 </table>
 
-<h2 align="left">Stack</h2>
+## Stack
 
-<p>
-<b>Languages</b>
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/typescript.png" alt="TypeScript" />
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/python.png" alt="Python" />
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c.png" alt="C" />
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/javascript.png" alt="JavaScript" />
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/kotlin.png" alt="Kotlin" />
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/swift.png" alt="Swift" />
-<br><b>Everyday and data</b>
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/bun_js.png" alt="Bun" />
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/express.png" alt="Express" />
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/react.png" alt="React" />
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/tailwind_css.png" alt="Tailwind CSS" />
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/postgresql.png" alt="PostgreSQL" />
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/prisma.png" alt="Prisma" />
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/supabase.png" alt="Supabase" />
-<img width="28" src="https://cdn.simpleicons.org/android/E8946F" alt="Android" />
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/electron.png" alt="Electron" />
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/docker.png" alt="Docker" />
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/linux.png" alt="Linux" />
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/git.png" alt="Git" />
-<br><b>Graphics</b>
-<img width="28" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/godot.png" alt="Godot" />
-<img width="28" src="https://cdn.simpleicons.org/threedotjs/E8946F" alt="Three.js" />
-<img width="28" src="https://cdn.simpleicons.org/gsap/E8946F" alt="GSAP" />
-</p>
+<table>
+  <tr>
+    <td width="16%"><b>Languages</b></td>
+    <td>
+      <img width="26" src="https://cdn.simpleicons.org/typescript/E8946F" alt="TypeScript" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/python/E8946F" alt="Python" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/c/E8946F" alt="C" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/javascript/E8946F" alt="JavaScript" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/kotlin/E8946F" alt="Kotlin" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/swift/E8946F" alt="Swift" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Build &amp; platform</b></td>
+    <td>
+      <img width="26" src="https://cdn.simpleicons.org/bun/E8946F" alt="Bun" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/express/E8946F" alt="Express" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/react/E8946F" alt="React" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/tailwindcss/E8946F" alt="Tailwind CSS" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/electron/E8946F" alt="Electron" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/docker/E8946F" alt="Docker" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/linux/E8946F" alt="Linux" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/git/E8946F" alt="Git" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/android/E8946F" alt="Android" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data &amp; graphics</b></td>
+    <td>
+      <img width="26" src="https://cdn.simpleicons.org/postgresql/E8946F" alt="PostgreSQL" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/prisma/E8946F" alt="Prisma" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/supabase/E8946F" alt="Supabase" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/godotengine/E8946F" alt="Godot" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/threedotjs/E8946F" alt="Three.js" />&nbsp;&nbsp;<img width="26" src="https://cdn.simpleicons.org/gsap/E8946F" alt="GSAP" />
+    </td>
+  </tr>
+</table>
 
-<h2 align="left">What I Build</h2>
+## Selected work
 
-- **Flux** - twenty-one tools behind a plan, execute, verify, retry loop. Streaming interleaves results with prose, so the verifier judges results it has not finished receiving, and vector memory can quietly poison every answer after one bad extraction.
-- **StudyDesk** - an Android app that turns a photographed timetable into classes with on-device OCR. The parser survives dark backgrounds, all four rotations and 12 px labels; noise cannot become a 19:20 lecture, and a rescan replaces rows instead of stacking them.
-- **Stellar Forge** - seat claims are race-safe across concurrent users, so registration uses serialisable transactions with row locking and one source of truth for the live counter. The 3D header is the easy part.
-- **de-ai** - a deterministic rewriter with no model. A 600-term technical blocklist fences off lexical swaps, and the pipeline re-scans its own output and reverts any swap that introduced a new tell.
-- **Meridian** - clinical triage from six lab practicals on real ICD-10-CM data, with no ORM or framework. Every generator bug became a named regression test.
-- **Glass Ticker** - one ticker on Electron, iOS, Android and a `<glass-ticker>` web component, published as npm, Python and JVM packages. Every binding ships a small data server because a browser cannot reach Yahoo directly, and all three rebuild the quote from the chart endpoint when the batch endpoint refuses a request.
+**Flux** - twenty-one tools behind a plan, execute, verify, retry loop. Streaming interleaves results with prose, so the verifier has to judge results it has not finished receiving.
 
-<h2 align="left">Now</h2>
+**StudyDesk** - an Android app that turns a photographed timetable into classes with on-device OCR. The parser survives dark backgrounds and 12 px labels, and noise cannot become a 19:20 lecture.
+
+**Glass Ticker** - one ticker on Electron, iOS, Android and a `<glass-ticker>` web component. Every binding ships a small data server because a browser cannot reach Yahoo directly.
+
+Also: **Stellar Forge** (race-safe seat claims), **de-ai** (a deterministic rewriter fenced by a 600-term blocklist), and **Meridian** (clinical triage from ICD-10-CM lab data).
+
+## Now
 
 Open to internships, collaboration, and being told I am doing something in a stupid way.
 
-<h2 align="left">Open source</h2>
+## Open source
 
 [![FLISK HALL OF FAME @shounakjoshi88-a11y • 1 merged PR](https://img.shields.io/badge/FLISK%20HALL%20OF%20FAME-%40shounakjoshi88_a11y%20%E2%80%A2%201%20merged%20PR-06b6d4?style=for-the-badge&labelColor=07080f)](https://github.com/flisk-sh/flisk/issues?q=is%3Aissue+is%3Aopen+label%3Acommunity)
 
 [![Founding Contributor #31 @shounakjoshi88-a11y](https://img.shields.io/static/v1?label=%E2%9A%A1%20FOUNDING%20CONTRIBUTOR&message=%2331%20of%20100%20%E2%80%A2%20%40shounakjoshi88-a11y&color=06b6d4&labelColor=07080f&style=for-the-badge)](https://discord.gg/qMu5Xn8Kaq)
 
-I fix small bugs in libraries I use: a test that fails first, a fix that makes it pass, and nothing else. Seventy-two have landed upstream, mostly parsers, numeric edges and rendering. Three examples:
+Seventy-two upstream fixes. A test that fails first, the smallest change that makes it pass, and nothing else:
 
-- [gonum/gonum#2139](https://github.com/gonum/gonum/pull/2139) - `StdDev` of constant data returned `NaN`; clamp the two-pass variance to zero.
-- [getkin/kin-openapi#1440](https://github.com/getkin/kin-openapi/pull/1440) - a YAML `$ref` whose value was not a string was accepted and failed later; reject it at parse time.
-- [charmbracelet/bubbles#1087](https://github.com/charmbracelet/bubbles/pull/1087) - the text-input cursor was one cell off for wide characters.
-
-The pattern is the point: a narrow failure, a regression test, and a fix a maintainer can read in one sitting.
+- [gonum/gonum#2139](https://github.com/gonum/gonum/pull/2139) - `StdDev` of constant data returned `NaN`
+- [getkin/kin-openapi#1440](https://github.com/getkin/kin-openapi/pull/1440) - a non-string YAML `$ref` was accepted
+- [charmbracelet/bubbles#1087](https://github.com/charmbracelet/bubbles/pull/1087) - the cursor was one cell off for wide characters
 
 ---
 
@@ -88,4 +82,4 @@ The pattern is the point: a narrow failure, a regression test, and a fix a maint
   <img src="https://komarev.com/ghpvc/?username=shounakjoshi88-a11y&label=Profile%20views&color=blue&style=flat" alt="Profile view count" />
 </p>
 
-<sub>The icons, fox and counter are static files I drew in <code>assets/</code>; the two Flisk badges are live shields.io images. The fox is a GIF because GitHub strips inline SVG from Markdown, and both themes are designed rather than inverted, with contrast clearing WCAG AA.</sub>
+<sub>Icons, fox and counter are local files I drew; the two Flisk badges are live shields.io images. The fox is a GIF because GitHub strips inline SVG from Markdown, and both themes are designed rather than inverted.</sub>
