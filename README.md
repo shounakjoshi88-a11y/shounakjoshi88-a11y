@@ -139,9 +139,11 @@ a stupid way.
 
 [![FLISK HALL OF FAME @shounakjoshi88-a11y • 1 merged PR](https://img.shields.io/badge/FLISK%20HALL%20OF%20FAME-%40shounakjoshi88_a11y%20%E2%80%A2%201%20merged%20PR-06b6d4?style=for-the-badge&labelColor=07080f)](https://github.com/flisk-sh/flisk/issues?q=is%3Aissue+is%3Aopen+label%3Acommunity)
 
+[![Founding Contributor #31 @shounakjoshi88-a11y](https://img.shields.io/static/v1?label=%E2%9A%A1%20FOUNDING%20CONTRIBUTOR&message=%2331%20of%20100%20%E2%80%A2%20%40shounakjoshi88-a11y&color=06b6d4&labelColor=07080f&style=for-the-badge)](https://discord.gg/qMu5Xn8Kaq)
+
 I fix small bugs in libraries I use. Each change is a test that fails first, a
 fix that makes it pass, and nothing else, so a maintainer can review it in a few
-minutes. Seventy-one of these have landed upstream. They cluster around parsers,
+minutes. Seventy-two of these have landed upstream. They cluster around parsers,
 numeric edge cases and rendering:
 
 - [gonum/gonum#2139](https://github.com/gonum/gonum/pull/2139) — `StdDev` of
@@ -173,8 +175,8 @@ than for sixty.
 </p>
 
 <sub>The icons, fox and profile-view counter are static files in
-<code>assets/</code>, drawn by me, so nothing local can quietly rot. The one
-exception is the Flisk badge above, which is a live shields.io image. The fox is a
+<code>assets/</code>, drawn by me, so nothing local can quietly rot. The two
+Flisk badges above are the exception: both are live shields.io images. The fox is a
 hand-drawn pixel sprite animated as a GIF, because GitHub strips inline SVG from
 Markdown. Both themes are designed rather than inverted, and contrast clears
 WCAG AA throughout.</sub>
